@@ -1,0 +1,16 @@
+BACKUP "quickloot/backup"
+AUTHOR "QuickLoot mod"
+VERSION v1.0
+
+LANGUAGE
+  English
+  en_US
+  "quickloot/lang/en_US/setup.tra"
+
+BEGIN @100 DESIGNATED 100
+  REQUIRE_PREDICATE GAME_IS ~bg2 tob bgt~ @101
+  MKDIR ~GUIScripts~
+  COPY ~quickloot/QuickLoot.py~ ~GUIScripts/QuickLoot.py~
+  COPY ~quickloot/quickloot_core.pyd~ ~GUIScripts/quickloot_core.pyd~
+  COPY ~quickloot/ActionsWindow.py~ ~GUIScripts/ActionsWindow.py~
+  COPY ~quickloot/MessageWindow.py~ ~GUIScripts/MessageWindow.py~

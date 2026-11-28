@@ -1,0 +1,14 @@
+BACKUP "customspellmenu/backup"
+AUTHOR "GemRB Spell Menu mod"
+VERSION v1.0
+
+LANGUAGE
+  English
+  en_US
+  "customspellmenu/lang/en_US/setup.tra"
+
+BEGIN @100 DESIGNATED 100
+  REQUIRE_PREDICATE GAME_IS ~bg2 tob bgt~ @101
+  MKDIR ~GUIScripts~
+  COPY ~customspellmenu/CustomSpellMenu.py~ ~GUIScripts/CustomSpellMenu.py~
+  COPY ~customspellmenu/ActionsWindow.py~ ~GUIScripts/ActionsWindow.py~
